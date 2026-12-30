@@ -1,0 +1,16 @@
+Copyright (c) 2026 EmilyDuet
+
+The installer scripts and documentation in this repository (install.ps1, uninstall.ps1,
+start.py, download.py, get_demo.py, the .bat files, models.json, README.md, index.html)
+are licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+License (CC BY-NC 4.0).
+
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Please credit "EmilyDuet" and link to https://emilyduet.github.io/minicpm-o-5.5-windows/
+Commercial use is not permitted without permission: iii.emily.duet@gmail.com
+
+This is an unofficial community installer. It is not affiliated with or endorsed by OpenBMB.
+
+Third-party components are NOT covered by this license and keep their own licenses:
+see THIRD-PARTY.md and the licenses/ folder.

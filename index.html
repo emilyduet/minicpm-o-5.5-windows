@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniCPM-o 5.5 Windows 一鍵安裝包（繁體中文，非官方）｜EmilyDuet</title>
+<meta name="description" content="點一個檔，把 MiniCPM-o 5.5 的即時視訊裝到自己的 Windows 電腦。繁體中文、附解除安裝、不能複製聲音。只在 RTX 5090 測過。">
+<style>:root{--bg:#0b0d10;--fg:#f4f6f8;--mut:#9aa4ae;--line:#232a31;--acc:#27d3f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Noto Sans TC,Microsoft JhengHei,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:56px 22px 80px}h1{font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 10px}h1 b{color:var(--acc)}h2{font-size:22px;margin:44px 0 10px;padding-top:22px;border-top:1px solid var(--line)}p{margin:10px 0}.mut{color:var(--mut)}a{color:var(--acc)}.btn{display:inline-block;margin:22px 0 6px;padding:15px 28px;border-radius:10px;background:var(--acc);color:#04222a;font-weight:700;font-size:19px;text-decoration:none}.btn:hover{filter:brightness(1.1)}.note{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:12px 16px;margin:18px 0;background:#10141a}ol,ul{padding-left:1.3em}li{margin:6px 0}code{background:#161c23;padding:2px 6px;border-radius:5px;font-size:.92em}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}footer{margin-top:50px;color:var(--mut);font-size:14px}</style>
+</head>
+<body>
+<main>
+<p class="mut">EmilyDuet｜非官方、繁體中文</p>
+<h1>MiniCPM-o 5.5<br><b>Windows 一鍵安裝包</b></h1>
+<p>點一個檔，把 MiniCPM-o 5.5 的即時視訊裝到自己的電腦：開鏡頭和麥克風，直接跟它講話。全部在你的電腦上跑，聲音和畫面不會傳出去。</p>
+<a class="btn" href="https://github.com/emilyduet/minicpm-o-5.5-windows/releases/download/v1.0/minicpm-o-5.5-windows-oneclick.zip">下載安裝包（很小，只有安裝程式）</a>
+<p class="mut">解壓縮後點「安裝.bat」。安裝時會再下載模型 24.66 GB、引擎約 580 MB，下載前會先問你。</p>
+<div class="note"><b>這不是官方版本。</b>模型、引擎、視訊網頁都是 <a href="https://github.com/OpenBMB">OpenBMB</a> 的作品，我們只做了安裝程式和 Windows 的修改。<br>
+<b>已經有人做了英文的一鍵包：</b><a href="https://github.com/winidi/minicpm-o-5.5-windows-rtx5090">winidi/minicpm-o-5.5-windows-rtx5090</a>。這一包的差別是繁體中文、附解除安裝、不能複製聲音。</div>
+<h2>電腦要多大</h2>
+<ul>
+<li>Windows 10 或 11（64 位元）</li>
+<li>NVIDIA 顯示卡，記憶體要放得下約 27 GB。<b>我們只在單張 RTX 5090（32 GB）、Windows 11 測過；其他顯示卡都沒測過。</b>24 GB 的卡目前放不下，安裝程式會直接擋下來</li>
+<li>硬碟空約 30 GB</li>
+<li>不用裝 Visual Studio、CUDA Toolkit、Python、Node.js</li>
+</ul>
+<h2>怎麼裝</h2>
+<ol>
+<li>下載上面的壓縮檔，解壓縮到你要的位置（資料夾名字有中文、有空白都可以，路徑不要太長）</li>
+<li>點「安裝.bat」。它會先檢查顯示卡和硬碟，不夠就停</li>
+<li>看清楚要下載什麼、多大，輸入 Y 同意</li>
+<li>等它跑完。網路斷了再點一次，會接著抓</li>
+<li>點桌面的「MiniCPM-o 5.5 即時視訊」，按「視訊」→「開始對話」，允許鏡頭和麥克風</li>
+</ol>
+<p class="mut">Windows 可能會跳「Windows 已保護您的電腦」，因為這些檔案沒有數位簽章。你信任來源再按「其他資訊」→「仍要執行」。我們不會叫你關防毒。</p>
+<p>要移除：點「解除安裝.bat」，只刪這個資料夾裡裝進來的東西和桌面捷徑。</p>
+<h2>不能複製聲音</h2>
+<p>只用官方引擎內建的那一個預設聲音。介面沒有上傳聲音的地方；直接對引擎送自訂的參考聲音，會被拒絕。</p>
+<h2>下載的東西和授權</h2>
+<table>
+<tr><th>東西</th><th>從哪來</th><th>授權</th></tr>
+<tr><td>模型 MiniCPM-o 5.5</td><td>安裝時從 Hugging Face 的 OpenBMB 官方下載</td><td>Apache-2.0</td></tr>
+<tr><td>引擎 llama.cpp-omni（Windows 版）</td><td>我們編好放在這個專案的 Releases</td><td>MIT</td></tr>
+<tr><td>NVIDIA CUDA 執行檔</td><td>在引擎壓縮檔裡，沒改</td><td>NVIDIA CUDA EULA</td></tr>
+<tr><td>官方視訊網頁</td><td>安裝時從 OpenBMB 官方下載，這個專案裡沒有</td><td>官方沒有放授權檔</td></tr>
+</table>
+<p>完整說明、已知問題和第三方清單：<a href="README.md">README.md</a>、<a href="THIRD-PARTY.md">THIRD-PARTY.md</a>、<a href="LICENSE">LICENSE</a></p>
+<footer>製作：<a href="https://www.youtube.com/@EmilyDuet">EmilyDuet</a>｜安裝程式和說明採 CC BY-NC 4.0，請標示 EmilyDuet，不可商業使用</footer>
+</main>
+</body>
+</html>
